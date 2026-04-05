@@ -7,6 +7,11 @@
 [![Website](https://img.shields.io/badge/nativtech.com.br-000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.nativtech.com.br/)
 [![Email](https://img.shields.io/badge/contato@nativtech.com.br-000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato@nativtech.com.br)
 
+[![Gabriel Santos](https://img.shields.io/badge/Gabriel_Santos-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-santos-silva-44638314b)
+[![Guilherme Almeida](https://img.shields.io/badge/Guilherme_Almeida-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-almeida-silva23)
+[![Carlos Passoni](https://img.shields.io/badge/Carlos_Passoni-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carloshpassoni)
+[![Leonardo Campos](https://img.shields.io/badge/Leonardo_Campos-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-o-campos)
+
 </div>
 
 ---
