@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="logo.png" alt="NativTech" width="120" />
+
 # NativTech
 
 [![Website](https://img.shields.io/badge/nativtech.com.br-000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.nativtech.com.br/)
