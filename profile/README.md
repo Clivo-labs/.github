@@ -2,7 +2,7 @@
 
 No mundo da tecnologia descartável, a gente constrói o que dura.
 
-Infraestrutura de software para profissões reguladas. Jurídico e saúde, onde dado sensível e processo crítico não admitem improviso. Construímos produtos próprios e software sob medida com arquitetura, segurança e conformidade desde a fundação.
+Infraestrutura de software para setores regulados, onde dado sensível e processo crítico não admitem improviso. Construímos produtos próprios e software sob medida com arquitetura, segurança e conformidade desde a fundação.
 
 [![Site](https://img.shields.io/badge/NATIVTECH.COM.BR-00D4AA?style=for-the-badge&logoColor=white)](https://www.nativtech.com.br/)
 
