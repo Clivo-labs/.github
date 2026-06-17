@@ -2,7 +2,7 @@
 
 No mundo da tecnologia descartável, a gente constrói o que dura.
 
-Holding de tecnologia para operações que não podem depender de improviso. Construímos produtos próprios e softwares sob medida com arquitetura, segurança e conformidade desde a fundação.
+Infraestrutura de software para profissões reguladas. Jurídico e saúde, onde dado sensível e processo crítico não admitem improviso. Construímos produtos próprios e software sob medida com arquitetura, segurança e conformidade desde a fundação.
 
 [![Site](https://img.shields.io/badge/NATIVTECH.COM.BR-00D4AA?style=for-the-badge&logoColor=white)](https://www.nativtech.com.br/)
 
@@ -12,15 +12,21 @@ Holding de tecnologia para operações que não podem depender de improviso. Con
 
 ## O que fazemos
 
-Operamos em duas frentes, com o mesmo padrão de exigência:
+Foco em duas verticais reguladas, com o mesmo padrão de exigência.
 
-### Produtos próprios
+### Jurídico
 
-- [Clivo](https://www.clivopsi.com.br/): software de gestão clínica para psicólogos. Prontuário, agenda, financeiro e teleconsulta numa plataforma só, com segurança e conformidade pensadas desde o primeiro dia.
+- Aurora: workspace jurídico com IA. Organiza o caso, pesquisa jurisprudência com as fontes citadas e gera rascunhos de peças, com a IA conhecendo o histórico do processo. Isolamento por escritório e trilha de auditoria.
 
-- [Mercury](https://mercury.nativtech.com.br/): plataforma de inteligência para arbitragem em marketplace. Inventário, logística e reconciliação em tempo real, com a margem real do pedido na hora que ele entra.
+### Saúde
 
 - Maia: plataforma de gestão para programas de residência médica. Profissionaliza a operação de centros de ensino e pesquisa, dá segurança ao acompanhamento dos residentes e devolve tempo ao time.
+
+- [Clivo](https://www.clivopsi.com.br/): software de gestão clínica para psicólogos. Prontuário, agenda, financeiro e teleconsulta numa plataforma só, com segurança e sigilo pensados desde o primeiro dia.
+
+### Outras frentes
+
+- [Mercury](https://mercury.nativtech.com.br/): plataforma de inteligência para arbitragem em marketplace. Inventário, logística e reconciliação em tempo real, com a margem real do pedido na hora que ele entra.
 
 ### Construções dedicadas
 
@@ -36,7 +42,7 @@ Software sob medida para operações que não cabem num produto pronto. Mesma ar
 
 3. Operação real, não demo. Teste, observabilidade, backup, plano de resposta e operação assistida. Não é só "subiu e funcionou", é continuar funcionando quando o problema aparece.
 
-4. Conformidade desde a fundação. LGPD e regulação setorial entram como decisão de arquitetura, nunca como acabamento.
+4. Conformidade desde a fundação. Conformidade e regulação setorial entram como decisão de arquitetura, nunca como acabamento.
 
 ---
 
