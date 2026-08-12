@@ -2,7 +2,8 @@
 
 No mundo da tecnologia descartável, a gente constrói o que dura.
 
-Infraestrutura de software para setores regulados, onde dado sensível e processo crítico não admitem improviso. Construímos produtos próprios e software sob medida com arquitetura, segurança e conformidade desde a fundação.
+Software house que constrói o sistema sob medida da sua operação.
+Um engenheiro da casa entra na sua operação, entende o processo real e entrega o sistema no ar, com escopo e preço fechados antes de construir.
 
 [![Site](https://img.shields.io/badge/NATIVTECH.COM.BR-00D4AA?style=for-the-badge&logoColor=white)](https://www.nativtech.com.br/)
 
@@ -21,12 +22,6 @@ Foco em duas verticais reguladas, com o mesmo padrão de exigência.
 ### Saúde
 
 - Maia: plataforma de gestão para programas de residência médica. Profissionaliza a operação de centros de ensino e pesquisa, dá segurança ao acompanhamento dos residentes e devolve tempo ao time.
-
-- [Clivo](https://www.clivopsi.com.br/): software de gestão clínica para psicólogos. Prontuário, agenda, financeiro e teleconsulta numa plataforma só, com segurança e sigilo pensados desde o primeiro dia.
-
-### Outras frentes
-
-- [Mercury](https://mercury.nativtech.com.br/): plataforma de inteligência para arbitragem em marketplace. Inventário, logística e reconciliação em tempo real, com a margem real do pedido na hora que ele entra.
 
 ### Construções dedicadas
 
