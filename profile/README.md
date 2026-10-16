@@ -11,18 +11,6 @@ Um engenheiro da casa entra na sua operação, entende o processo real e entrega
 
 ---
 
-## O que fazemos
-
-Foco em duas verticais reguladas, com o mesmo padrão de exigência.
-
-### Jurídico
-
-- Aurora: workspace jurídico com IA. Organiza o caso, pesquisa jurisprudência com as fontes citadas e gera rascunhos de peças, com a IA conhecendo o histórico do processo. Isolamento por escritório e trilha de auditoria.
-
-### Saúde
-
-- Maia: plataforma de gestão para programas de residência médica. Profissionaliza a operação de centros de ensino e pesquisa, dá segurança ao acompanhamento dos residentes e devolve tempo ao time.
-
 ### Construções dedicadas
 
 Software sob medida para operações que não cabem num produto pronto. Mesma arquitetura, mesma segurança, mesmo cuidado de quem entende que produção de verdade não admite improviso.
